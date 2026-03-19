@@ -115,3 +115,36 @@ age = 36
 # valid
 txt = f"My name is John, I am {age}" # f means format i.e. while formatting print the string and process a variable value here {age}
 print(txt)
+
+print("Another example of formatting text with dynamic value.......")
+price = 59
+cricketBatPriceStatement = f"The price is of the cricket bat is {price} dollars"
+print(cricketBatPriceStatement)
+
+# decimal value in dynamic statement
+price = 59
+txt = f"The actual decimal price is {price:.2f} dollars" # .2f like dot 2 floating decimal points
+print(txt)
+
+# mathematical value in a statement
+txt = f"The price post calculation is {20 * 59} dollars"
+print(txt)
+
+print("The escapae character ")
+txt = "We are the so-called \"Vikings\" from the north." # double quotes within double quotes
+
+# Create the variable
+txt = "Hello, World!"
+
+# Print characters from index 2 to 5
+print(txt[2:5])
+
+# Print in upper case
+print(txt.upper())
+
+# Create the name variable
+name = "Python"
+
+# Print using an f-string
+statement = f"I love {name}"
+print(statement)
